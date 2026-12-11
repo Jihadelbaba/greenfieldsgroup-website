@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Fields General Trading LTD</title>
+<meta name="claude:search" content="Company website for Green Fields General Trading LTD, a Dubai-based supplier of humanitarian relief items, water treatment, Toyota and armoured vehicles, ambulances and mobile clinics, armour plates and helmets, barrier systems and bulk food commodities. Each product category has its own page with photos, specifications and packing data, reached from an Our products menu in the top bar. Deep green and white corporate design with About, Track record, Quality and Contact pages and a quote request form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, institutional, confident: a supplier procurement officers can trust.
+   IDEA: a supply catalogue with one page per product category, each backed by photos, specs and packing data.
+   PICTURE: real product photography; vehicles on white studio cards.
+   COLOUR and TYPE: Green Fields brand green on deep forest and white; Inter throughout.
+   LAYOUT: sticky header with products menu; hash-routed pages: home, eight categories, about, record, quality, contact. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1a10);--bg2:light-dark(#f2f5ee,#162517);--card:light-dark(#ffffff,#1b2c1c);
+--ink:light-dark(#141a15,#eef3ea);--body:light-dark(#3a443c,#c9d3c6);--muted:light-dark(#5e6a61,#9fae9e);
+--line:light-dark(#dde4d6,#2b3d2c);--green:light-dark(#487629,#8fc46a);--greenD:#2f5419;--forest:#152b12;--lime:#b5d38f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:136px}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{color:var(--ink);line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:600}h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+p{margin:0}img{display:block;max-width:100%}a{color:var(--green)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(48px,6vw,88px) 0}.alt{background:var(--bg2)}
+.lead{font-size:18px;max-width:62ch;margin-top:14px}
+.kick{font-size:14px;font-weight:600;color:var(--green);margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s}
+.btn-p{background:var(--green);color:#fff}.btn-p:hover{background:var(--greenD)}
+.btn-o{border-color:currentColor;color:inherit;background:none}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.view{display:none}.view[data-on]{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<style>
+.hdr{position:sticky;top:0;z-index:50;background:var(--bg);box-shadow:0 1px 0 var(--line)}
+.hdr .row1{display:flex;align-items:center;gap:20px;height:72px}
+.logo{flex:none}.logo img{height:44px;width:auto}.logo .dk{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo .lt{display:none}:root:not([data-theme=light]) .logo .dk{display:block}}
+:root[data-theme=dark] .logo .lt{display:none}:root[data-theme=dark] .logo .dk{display:block}
+.nav{display:flex;align-items:center;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar,.cats::-webkit-scrollbar{display:none}
+.nav a{flex:none;display:flex;align-items:center;height:44px;padding:0 13px;border-radius:8px;color:var(--ink);text-decoration:none;font:500 15px Inter,sans-serif;white-space:nowrap}
+.nav a:hover{background:var(--bg2)}
+.nav a[aria-current=page]{color:var(--green);font-weight:600}
+.qbtn{flex:none;background:var(--green);color:#fff;min-height:44px;padding:0 20px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;display:flex;align-items:center;white-space:nowrap}
+.qbtn:hover{background:var(--greenD)}
+.catbar{background:var(--forest)}
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding-block:6px}
+@media(max-width:600px){.cats{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}}
+.cats a{flex:none;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;color:rgba(255,255,255,.86);text-decoration:none;font:500 14px Inter,sans-serif;white-space:nowrap}
+.cats a:hover{background:rgba(255,255,255,.1);color:#fff}
+.cats a[aria-current=page]{background:var(--lime);color:var(--forest);font-weight:600}
+.cats a img{width:26px;height:26px;border-radius:50%;object-fit:cover;background:#fff}
+@media(max-width:1060px){
+ .hdr .row1{flex-wrap:wrap;height:auto;padding-top:10px;gap:8px 16px}
+ .qbtn{margin-left:auto}
+ .nav{order:3;width:100%;margin:0 calc(-1 * max(5vw,16px));padding:0 max(5vw,16px) 6px;width:calc(100% + 2 * max(5vw,16px))}
+ .nav a{padding:0 12px;height:42px}
+}
+</style>
+<header class="hdr" id="hdr">
+  <div class="wrap row1">
+    <a class="logo" href="#home" aria-label="Green Fields General Trading LTD, home">
+      <img class="lt" src="img/logo.png" alt="Green Fields General Trading LTD" width="74" height="44">
+      <img class="dk" src="img/logo-white.png" alt="" width="74" height="44">
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#products">Our products</a>
+      <a href="#about">About us</a>
+      <a href="#projects">Projects</a>
+      <a href="#record">Track record</a>
+      <a href="#quality">Quality</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="qbtn" href="#contact">Request a quote</a>
+  </div>
+  <div class="catbar"><nav class="wrap cats" id="cats" aria-label="Product categories"></nav></div>
+</header>
+
+<main id="main">
+
+<!-- ============ HOME ============ -->
+<style>
+.hero{background:var(--forest);color:#fff}
+.hero .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,56px);align-items:center;padding-top:clamp(44px,6vw,84px);padding-bottom:clamp(40px,5vw,72px)}
+.hero h1{color:#fff;font-size:clamp(38px,5.2vw,62px);font-weight:600;letter-spacing:-.035em;line-height:1.02}
+.hero p{color:rgba(255,255,255,.82);font-size:18px;margin-top:20px;max-width:52ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .btn-p{background:var(--lime);color:var(--forest)}.hero .btn-p:hover{background:#fff}.hero .btn-o{color:#fff}
+.mosaic{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:clamp(300px,36vw,450px)}
+.mosaic a{border-radius:14px;overflow:hidden;position:relative;background:#fff;display:block}
+.mosaic a:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover}.mosaic a:first-child img{object-fit:contain;padding:6%}
+.cap{position:absolute;left:10px;bottom:10px;background:rgba(15,25,14,.8);color:#fff;font-size:13px;padding:4px 10px;border-radius:6px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.18)}
+.stats div{padding:22px 16px 26px 0}.stats div+div{padding-left:20px;border-left:1px solid rgba(255,255,255,.18)}
+.stats b{display:block;font-size:clamp(26px,3vw,36px);font-weight:600;color:var(--lime);letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.stats span{display:block;font-size:14px;color:rgba(255,255,255,.75);margin-top:8px;line-height:1.4}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.pcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.pcard:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(10,30,10,.12)}
+.pcard .im{aspect-ratio:4/3;background:#fff;overflow:hidden}
+.pcard img{width:100%;height:100%;object-fit:cover}.pcard img.ct{object-fit:contain;padding:7%}
+.pcard .tx{padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pcard p{font-size:14.5px;color:var(--muted);line-height:1.5}
+.pcard .go{margin-top:auto;padding-top:10px;font-size:14px;font-weight:600;color:var(--green)}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px}
+.why div{border-top:1.5px solid var(--green);padding-top:14px}.why p{font-size:15px;margin-top:6px}
+@media(max-width:1000px){.grid,.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero .top{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){padding-left:0;border-left:0}.stats div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.18)}}
+@media(max-width:520px){.grid,.why{grid-template-columns:1fr}.mosaic{height:290px}}
+</style>
+<div class="view" id="v-home" data-title="Green Fields General Trading LTD">
+  <section class="hero">
+    <div class="wrap top">
+      <div>
+        <h1>Supplies that arrive where they are needed.</h1>
+        <p>Green Fields General Trading LTD sources, ships and delivers humanitarian relief items, water treatment, Toyota and armoured vehicles, ambulances, protective equipment, barrier systems and bulk food commodities for international organisations and their partners.</p>
+        <div class="ctas"><a class="btn btn-p" href="#products">Our products</a><a class="btn btn-o" href="#contact">Request a quote</a></div>
+      </div>
+      <div class="mosaic">
+        <a href="#vehicles"><img src="img/lc76.webp" alt="Toyota Land Cruiser LC76 hardtop" width="800" height="495"><span class="cap">Toyota vehicles</span></a>
+        <a href="#relief"><img src="img/tent-family.webp" alt="Arched family shelter tent"><span class="cap">Humanitarian relief</span></a>
+        <a href="#water"><img src="img/water-ro.webp" alt="Containerised water treatment units"><span class="cap">Water treatment</span></a>
+      </div>
+    </div>
+    <div class="wrap"><div class="stats">
+      <div><b>2022</b><span>Founded in Dubai, UAE</span></div>
+      <div><b>12</b><span>Supply contracts, 2023–2026</span></div>
+      <div><b>8</b><span>Countries served</span></div>
+      <div><b>USD 1.38M</b><span>Combined contract value</span></div>
+    </div></div>
+  </section>
+  <section class="band" id="products">
+    <div class="wrap">
+      <div class="kick">Our products</div>
+      <h2>Eight product categories, one accountable team.</h2>
+      <p class="lead">Choose a category to see the full range, specifications and packing data.</p>
+      <div class="grid" id="pgrid"></div>
+    </div>
+  </section>
+  <section class="band alt">
+    <div class="wrap">
+      <div class="kick">How we work</div>
+      <h2>From request to handover, one team stays accountable.</h2>
+      <div class="why">
+        <div><h3>Specification first</h3><p>We quote exactly what the tender asks for, and say so when we cannot.</p></div>
+        <div><h3>Direct from source</h3><p>Established manufacturers in the UAE, Türkiye, China and beyond.</p></div>
+        <div><h3>Delivery to destination</h3><p>Sea, air and road freight, customs clearance and inland transport.</p></div>
+        <div><h3>Transparent documentation</h3><p>Samples, test reports and certificates before shipment.</p></div>
+      </div>
+      <div class="ctas"><a class="btn btn-p" href="#about">About Green Fields</a><a class="btn btn-o" href="#record">Our track record</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ SHARED PAGE + PRODUCT STYLES ============ -->
+<style>
+.phead{background:var(--forest);color:#fff;padding:clamp(36px,5vw,64px) 0 clamp(32px,4vw,52px)}
+.crumb{font-size:14px;color:rgba(255,255,255,.7);margin-bottom:14px}.crumb a{color:var(--lime);text-decoration:none}
+.phead h1{color:#fff;font-size:clamp(34px,4.4vw,52px);font-weight:600;letter-spacing:-.03em}
+.phead p{color:rgba(255,255,255,.82);font-size:18px;max-width:64ch;margin-top:14px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.jump button{min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);background:none;color:#fff;font:500 14.5px Inter,sans-serif;cursor:pointer}
+.jump button:hover{background:rgba(255,255,255,.1)}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+.prod+.prod{margin-top:clamp(48px,6vw,80px);padding-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+.gallery{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.gallery figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;aspect-ratio:4/3;border:1px solid var(--line);position:relative}
+.gallery figure.w{grid-column:span 2;aspect-ratio:1/1}
+.gallery figure.wide{grid-column:span 2;aspect-ratio:16/10}
+.gallery img{width:100%;height:100%;object-fit:cover}.gallery img.ct{object-fit:contain;padding:5%}
+.prod h2{font-size:clamp(26px,3vw,34px)}
+.feat{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}
+.feat li{position:relative;padding-left:24px;font-size:15px}
+.feat li::before{content:"";position:absolute;left:2px;top:7px;width:11px;height:6px;border-left:2px solid var(--green);border-bottom:2px solid var(--green);transform:rotate(-45deg)}
+.tt{font-size:14px;font-weight:600;color:var(--ink);margin:26px 0 8px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table.d{width:100%;border-collapse:collapse;font-size:14.5px}
+table.d th,table.d td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+table.d thead th{background:var(--bg2);color:var(--ink);font-weight:600;font-size:13.5px}
+table.d tbody th{color:var(--ink);font-weight:600}
+table.d td{font-variant-numeric:tabular-nums}
+table.d tr:last-child>*{border-bottom:0}
+.specs{border-top:1.5px solid var(--ink);width:100%;border-collapse:collapse;font-size:15px;margin-top:18px}
+.specs th{text-align:left;font-weight:600;color:var(--ink);padding:11px 16px 11px 0;white-space:nowrap;vertical-align:top;width:1%}
+.specs td{padding:11px 0;vertical-align:top}.specs tr{border-bottom:1px solid var(--line)}
+.note{font-size:13.5px;color:var(--muted);margin-top:8px}
+.prod .btn{margin-top:24px}
+.linkcard{display:flex;gap:20px;align-items:center;background:var(--forest);color:#fff;border-radius:16px;padding:22px 26px;margin-top:20px;flex-wrap:wrap}
+.linkcard div{flex:1 1 300px}.linkcard b{font-size:19px;display:block}.linkcard p{color:rgba(255,255,255,.8);font-size:15px;margin-top:4px}
+.linkcard .btn{background:var(--lime);color:var(--forest)}
+@media(max-width:900px){.prod{grid-template-columns:1fr}}
+@media(max-width:600px){.feat{grid-template-columns:1fr}.specs th{white-space:normal;width:34%}}
+</style>
+
+<!-- ============ HUMANITARIAN RELIEF ============ -->
+<div class="view" id="v-relief" data-title="Humanitarian relief items · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / <a href="#products">Products</a> / Humanitarian relief</div>
+    <h1>Humanitarian relief items</h1>
+    <p>Water containers, buckets, latrine boards, family and warehouse tents, and water treatment for camps, distributions and emergency response, made by ISO 9001, 14001 and 45001 certified manufacturing partners.</p>
+    <div class="jump" id="reliefJump"></div>
+  </div></section>
+  <section class="band"><div class="wrap amb-grid" id="reliefBody"></div></section>
+</div>
+
+<!-- ============ WATER TREATMENT ============ -->
+<div class="view" id="v-water" data-title="Water treatment · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / <a href="#products">Products</a> / Water treatment</div>
+    <h1>Water treatment solutions</h1>
+    <p>Water treatment and filtration supplied with Concorde-Corodex Group, a UAE-based specialist in water purification, desalination and wastewater treatment. Systems are sized to the raw-water source and the population to be served.</p>
+  </div></section>
+  <section class="band"><div class="wrap">
+    <div class="prod">
+      <div class="gallery"><figure class="wide"><img src="img/water-ro.webp" alt="Containerised reverse-osmosis water treatment units" loading="lazy"></figure></div>
+      <div>
+        <h2>Clean water where there is none.</h2>
+        <table class="specs">
+          <tr><th scope="row">Containerised RO</th><td>Brackish-water and seawater desalination for camps and remote sites</td></tr>
+          <tr><th scope="row">Filtration</th><td>Multimedia, carbon and ultrafiltration with chlorination or UV</td></tr>
+          <tr><th scope="row">Water softening</th><td>Hardness removal for facilities and equipment</td></tr>
+          <tr><th scope="row">Wastewater</th><td>Packaged sewage and effluent treatment plants</td></tr>
+          <tr><th scope="row">Consumables</th><td>Membranes, cartridges and treatment chemicals</td></tr>
+        </table>
+        <ul class="feat">
+          <li>Proposal matched to the water analysis and daily output</li>
+          <li>Factory-tested units in 20 ft or 40 ft containers</li>
+          <li>Freight, customs clearance and delivery to site</li>
+          <li>Commissioning, operator training and spare parts</li>
+        </ul>
+        <a class="btn btn-p" href="#contact" data-q="Water treatment">Request a quote</a>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ TOYOTA VEHICLES ============ -->
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 14.5px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.vcard .im{background:#fff;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;position:relative}
+.vcard .im img{width:100%;height:100%;object-fit:contain;padding:4% 6%}
+.vcard .ph{display:flex;flex-direction:column;align-items:center;gap:10px;color:#7b8a7d;font-size:14px}.vcard .ph svg{width:120px;height:60px}
+.badge{position:absolute;top:12px;left:12px;display:flex;align-items:center;gap:6px;background:var(--forest);color:#fff;font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.badge svg{width:13px;height:13px}
+.vcard .tx{padding:20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.vcard h3{font-size:21px}.vcard h3 span{color:var(--green)}
+.vcard .ty{font-size:13.5px;color:var(--muted);font-weight:500}.vcard p{font-size:14.5px}
+.vcard .del{font-size:13.5px;color:var(--green);font-weight:600}
+.vcard .btn{margin-top:auto;align-self:flex-start;min-height:44px;font-size:14px}
+.vcard .row{margin-top:auto;padding-top:12px}
+@media(max-width:1000px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.vgrid{grid-template-columns:1fr}}
+</style>
+<div class="view" id="v-vehicles" data-title="Toyota vehicles · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / <a href="#products">Products</a> / Toyota vehicles</div>
+    <h1>Toyota vehicles</h1>
+    <p>New Toyota vehicles in export specification from the UAE, delivered by RoRo, container or road to programme locations. Every model can be ordered as a standard or an armoured vehicle.</p>
+  </div></section>
+  <section class="band alt"><div class="wrap">
+    <div class="chips" role="group" aria-label="Filter vehicles" id="chips"></div>
+    <div class="vgrid" id="vgrid"></div>
+    <div class="linkcard">
+      <div><b>Every model is available armoured</b><p>Any Toyota above can be built and certified to the protection level your tender requires.</p></div>
+      <a class="btn" href="#armoured">Armoured vehicles</a>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ ARMOURED VEHICLES ============ -->
+<div class="view" id="v-armoured" data-title="Armoured vehicles · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / <a href="#products">Products</a> / Armoured vehicles</div>
+    <h1>Armoured vehicles</h1>
+    <p>Any Toyota we supply can be ordered in an armoured configuration, built to the protection level named in the tender and supplied with certification from recognised test standards.</p>
+  </div></section>
+  <section class="band"><div class="wrap">
+    <div class="prod">
+      <div class="gallery">
+        <figure class="wide"><img class="ct" src="img/lc79-double.webp" alt="Toyota Land Cruiser LC79 double cab" loading="lazy"></figure>
+        <figure><img class="ct" src="img/lc76.webp" alt="Toyota Land Cruiser LC76" loading="lazy"></figure>
+        <figure><img class="ct" src="img/hilux.webp" alt="Toyota Hilux double cab" loading="lazy"></figure>
+      </div>
+      <div>
+        <h2>Protection for the people who work in insecure places.</h2>
+        <table class="specs">
+          <tr><th scope="row">Armoured SUVs and vans</th><td>Land Cruiser LC300, LC76, Fortuner and Hiace</td></tr>
+          <tr><th scope="row">Armoured pick-ups</th><td>Land Cruiser LC79 and Hilux, for patrol, escort and logistics</td></tr>
+          <tr><th scope="row">Protection</th><td>Opaque and transparent armour, reinforced suspension, run-flat systems</td></tr>
+          <tr><th scope="row">Standards</th><td>CEN 1063 / EN 1522, VPAM BRV, STANAG 4569</td></tr>
+          <tr><th scope="row">Compliance</th><td>End-user certificates, export and import permits, sanctions screening</td></tr>
+          <tr><th scope="row">Support</th><td>Warranty, maintenance guidance and spare parts with the builder</td></tr>
+        </table>
+        <a class="btn btn-p" href="#contact" data-q="Armoured vehicles">Request a quote</a>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ AMBULANCES ============ -->
+<style>
+.amb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.acard{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.acard .im{background:rgb(53,59,77);aspect-ratio:16/10;position:relative}
+.acard .im{overflow:hidden}.acard .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.acard .im img.cv{object-fit:cover}
+#reliefBody{align-items:start}
+.rs{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.rs::-webkit-scrollbar{display:none}
+.rs img{position:static!important;flex:0 0 100%;scroll-snap-align:start;object-fit:contain;padding:0!important;background:#f2f5ee}
+.rnav{position:absolute;right:10px;bottom:10px;display:flex;gap:6px}
+.rnav button{width:40px;height:40px;border-radius:50%;border:0;background:rgba(15,25,14,.8);color:#fff;font-size:17px;cursor:pointer}
+.rnav span{align-self:center;background:rgba(15,25,14,.8);color:#fff;font-size:12.5px;padding:3px 9px;border-radius:999px}
+.rcard .im{background:#fff;border-bottom:1px solid var(--line)}.rcard .im img{padding:5%}.rcard .im img.cv{padding:0}
+.acard details .scroll{margin:0 0 14px}.acard details .note{margin:-6px 0 14px}
+.acard .std{box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.acard .std{position:absolute;top:12px;left:12px;background:#fff;color:#141a15;font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.acard .tx{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.acard h3{font-size:22px}.acard .mk{font-size:13.5px;font-weight:600;color:var(--green)}.acard p{font-size:15px}
+.acard details{border-top:1px solid var(--line)}.acard details:last-of-type{border-bottom:1px solid var(--line)}
+.acard summary{cursor:pointer;min-height:46px;display:flex;align-items:center;justify-content:space-between;font-weight:600;color:var(--ink);font-size:15px;list-style:none}
+.acard summary::-webkit-details-marker{display:none}
+.acard summary::after{content:"+";font-size:22px;font-weight:400;color:var(--green)}.acard details[open] summary::after{content:"−"}
+.acard ul{margin:0 0 14px;padding-left:20px;font-size:14.5px;columns:2;column-gap:24px}.acard ul li{break-inside:avoid;margin-bottom:4px}
+.acard .btn{margin-top:14px;align-self:flex-start;min-height:44px;font-size:14px}
+.amb-more{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:48px;align-items:start}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;scrollbar-width:none}.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 100%;margin:0;scroll-snap-align:start;position:relative;aspect-ratio:3/2;border-radius:14px;overflow:hidden;background:#eee}
+.gal img{width:100%;height:100%;object-fit:cover}
+.galnav{display:flex;gap:10px;margin-top:12px}
+.galnav button{width:46px;height:46px;border-radius:10px;border:0;background:var(--green);color:#fff;font-size:20px;cursor:pointer}.galnav button:disabled{opacity:.35;cursor:default}
+.opts{columns:2;column-gap:28px;padding:0;margin:16px 0 0;list-style:none}.opts li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+@media(max-width:860px){.amb-grid,.amb-more{grid-template-columns:1fr}}
+@media(max-width:520px){.acard ul,.opts{columns:1}}
+</style>
+<div class="view" id="v-ambulances" data-title="Ambulances & mobile clinics · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / <a href="#products">Products</a> / Ambulances &amp; mobile clinics</div>
+    <h1>Ambulances &amp; mobile clinics</h1>
+    <p>Patient transport ambulances, 4×4 field ambulances and mobile clinics on Toyota and Nissan platforms, converted in Dubai to EN 1789 / GSO 1789 requirements and configured to each project's patient capacity, layout and medical equipment list.</p>
+  </div></section>
+  <section class="band"><div class="wrap">
+    <div class="amb-grid" id="agrid"></div>
+    <div class="amb-more">
+      <div>
+        <div class="gal" id="gal" tabindex="0" aria-label="Ambulance interiors">
+          <figure><img src="img/amb-lc-interior.webp" alt="4x4 ambulance patient cabin with stretcher and oxygen cylinders" loading="lazy"><span class="cap">4×4 ambulance patient cabin</span></figure>
+          <figure><img src="img/amb-van-interior.webp" alt="Patient transport van interior with stretcher and bench seating" loading="lazy"><span class="cap">Patient transport cabin</span></figure>
+          <figure><img src="img/amb-coaster-rear.webp" alt="Toyota Coaster mobile clinic with rear doors open" loading="lazy"><span class="cap">Coaster mobile clinic, rear access</span></figure>
+        </div>
+        <div class="galnav"><button type="button" id="gPrev" aria-label="Previous photo">←</button><button type="button" id="gNext" aria-label="Next photo">→</button></div>
+      </div>
+      <div>
+        <h3>Optional features</h3>
+        <ul class="opts">
+          <li>Automatic cabin disinfection</li><li>Oxygen concentrator</li><li>On-board medical suction</li><li>NIBP and SpO2 monitoring</li><li>Wi-Fi and RFID connectivity</li><li>Medical fridge and steriliser</li><li>Telemedicine integration</li><li>360° camera system</li><li>Extended roof configuration</li><li>Right-hand drive and suspension lift</li>
+        </ul>
+        <p style="margin-top:16px;font-size:15px">Every unit is built to the customer's operational requirements and medical application. Additional configurations are available on request.</p>
+        <a class="btn btn-p" href="#contact" data-q="Ambulances &amp; mobile clinics" style="margin-top:20px">Request an ambulance quote</a>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ ARMOUR PLATES & HELMETS ============ -->
+<style>
+.helms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+</style>
+<div class="view" id="v-ppe" data-title="Armour plates & helmets · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / <a href="#products">Products</a> / Armour plates &amp; helmets</div>
+    <h1>Armour plates &amp; helmets</h1>
+    <p>Personal protective equipment for security personnel, field teams and peacekeeping contingents, supplied to the protection level, colour and sizing the tender specifies, including UN blue.</p>
+  </div></section>
+  <section class="band"><div class="wrap">
+    <div class="prod">
+      <div class="gallery">
+        <figure class="wide"><img class="ct" src="img/ppe-set.webp" alt="Plate carriers, armour plates and ballistic helmets" loading="lazy"></figure>
+        <figure><img class="ct" src="img/helmet-un.webp" alt="UN-blue high-cut ballistic helmet" loading="lazy"><span class="cap">UN-blue high-cut helmet</span></figure>
+        <figure><img class="ct" src="img/helmet-tan.webp" alt="Tan high-cut tactical helmet" loading="lazy"><span class="cap">High-cut tactical helmet</span></figure>
+      </div>
+      <div>
+        <h2>Armour plates, plate carriers and ballistic helmets.</h2>
+        <table class="specs">
+          <tr><th scope="row">Armour plates</th><td>Hard armour plates, standalone or in-conjunction, to the NIJ level required</td></tr>
+          <tr><th scope="row">Carriers and vests</th><td>MOLLE webbing, quick release, soft armour inserts</td></tr>
+          <tr><th scope="row">Helmets</th><td>High-cut and full-cut shells in UN blue, tan, olive or black</td></tr>
+          <tr><th scope="row">Uniforms and boots</th><td>Field uniforms and military boots in full size runs</td></tr>
+          <tr><th scope="row">Documents</th><td>Ballistic test reports and certificates with each offer</td></tr>
+        </table>
+        <p class="note">Supplied to IOM in Haiti under two purchase orders in December 2025. Controlled items are supplied only against end-user documentation.</p>
+        <a class="btn btn-p" href="#contact" data-q="Armour plates & helmets">Request a quote</a>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ BARRIER SYSTEMS ============ -->
+<div class="view" id="v-barriers" data-title="Barrier systems · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / <a href="#products">Products</a> / Barrier systems</div>
+    <h1>Barrier systems</h1>
+    <p>Military sand barriers for force protection and perimeter defence, and rapid-deployment flood barriers that can be installed, removed and reused.</p>
+    <div class="jump"><button type="button" data-jump="b-mil">Military barriers</button><button type="button" data-jump="b-flood">Flood barriers</button></div>
+  </div></section>
+  <section class="band"><div class="wrap">
+    <div class="prod" id="b-mil">
+      <div class="gallery">
+        <figure class="wide"><img src="img/barrier-military.webp" alt="Two-tier sand barrier wall" loading="lazy"></figure>
+        <figure><img class="ct" src="img/barrier-unit.webp" alt="Single barrier cell, welded mesh with geotextile lining" loading="lazy"></figure>
+        <figure><img class="ct" src="img/barrier-sizes.webp" alt="Drawings of MIL 1 to MIL 4 barrier units" loading="lazy"></figure>
+      </div>
+      <div>
+        <div class="kick">Military barrier systems</div>
+        <h2>HESCO-type sand barriers.</h2>
+        <p style="margin-top:14px">Collapsible lines of cells made from welded galvanised steel mesh lined with non-woven geotextile. Units ship flat-packed and are filled on site with sand, soil or gravel, so long perimeters can be built quickly with light plant.</p>
+        <div class="tt">Standard sizes</div>
+        <div class="scroll"><table class="d"><thead><tr><th>Unit</th><th>Height</th><th>Width</th><th>Length</th><th>Cells</th></tr></thead><tbody>
+          <tr><th>MIL 1</th><td class="n">1.37 m</td><td class="n">1.06 m</td><td class="n">10 m</td><td class="n">9</td></tr>
+          <tr><th>MIL 2</th><td class="n">0.61 m</td><td class="n">0.61 m</td><td class="n">1.22 m</td><td class="n">2</td></tr>
+          <tr><th>MIL 3</th><td class="n">1.00 m</td><td class="n">1.00 m</td><td class="n">10 m</td><td class="n">10</td></tr>
+          <tr><th>MIL 4</th><td class="n">1.00 m</td><td class="n">1.52 m</td><td class="n">10 m</td><td class="n">10</td></tr>
+        </tbody></table></div>
+        <table class="specs">
+          <tr><th scope="row">Uses</th><td>Perimeter and blast walls, checkpoints, revetments, erosion control</td></tr>
+          <tr><th scope="row">Delivered</th><td>13 km and 6 km of sand defence barrier with consultancy (2024)</td></tr>
+        </table>
+        <a class="btn btn-p" href="#contact" data-q="Barrier systems: military">Request a quote</a>
+      </div>
+    </div>
+    <div class="prod" id="b-flood">
+      <div class="gallery">
+        <figure class="wide"><img src="img/flood-line.webp" alt="Free-standing flood barrier line along a shore" loading="lazy"></figure>
+        <figure class="wide"><img src="img/flood-wall.webp" alt="Flood barrier holding back water" loading="lazy"></figure>
+      </div>
+      <div>
+        <div class="kick">Flood barrier solutions</div>
+        <h2>Rapid-deployment flood lines.</h2>
+        <p style="margin-top:14px">Free-standing L-shaped panels that use the weight of the water to hold their place. Panels interlock into continuous lines that a small team can install and remove without heavy equipment, alongside water-filled tube barriers and modular temporary walls.</p>
+        <table class="specs">
+          <tr><th scope="row">Heights</th><td>50, 60, 75, 100, 110 and 150 cm</td></tr>
+          <tr><th scope="row">Material</th><td>ABS or PP panels with sealing base</td></tr>
+          <tr><th scope="row">Reuse</th><td>Removable and stackable for storage</td></tr>
+          <tr><th scope="row">IOM Mauritania</th><td>7,220 m flood line defence barrier supplied and installed (2025)</td></tr>
+          <tr><th scope="row">UAE</th><td>5 km temporary separation wall (2024)</td></tr>
+        </table>
+        <a class="btn btn-p" href="#contact" data-q="Barrier systems: flood">Request a quote</a>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ FOOD ============ -->
+<div class="view" id="v-food" data-title="Bulk food commodities · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / <a href="#products">Products</a> / Bulk food commodities</div>
+    <h1>Bulk food commodities</h1>
+    <p>As an active commodity trader, GFGT supplies staple foods in volume for food-assistance programmes and institutional buyers, by bulk vessel or in containers, with independent inspection at loading.</p>
+  </div></section>
+  <section class="band"><div class="wrap">
+    <div class="prod">
+      <div class="gallery"><figure class="wide" id="foodFig"></figure></div>
+      <div>
+        <h2>Staple foods, shipped in bulk.</h2>
+        <table class="specs">
+          <tr><th scope="row">Wheat</th><td>Milling wheat and wheat flour, bulk or bagged</td></tr>
+          <tr><th scope="row">Rice</th><td>Long grain, parboiled and medium grain, in 25 or 50 kg bags</td></tr>
+          <tr><th scope="row">Vegetable oil</th><td>Sunflower, soybean and palm olein; refined, fortified on request</td></tr>
+          <tr><th scope="row">Grains</th><td>Maize, barley and sorghum, bulk or bagged</td></tr>
+          <tr><th scope="row">Terms</th><td>FOB, CFR, CIF or DAP; spot cargoes and term contracts</td></tr>
+        </table>
+        <ul class="feat">
+          <li>Independent quality and quantity certificates</li>
+          <li>Certificate of origin and phytosanitary certificate</li>
+          <li>Fumigation certificate where applicable</li>
+          <li>Programme branding and labelling on bags</li>
+        </ul>
+        <a class="btn btn-p" href="#contact" data-q="Bulk food commodities">Request a quote</a>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:baseline}
+.steps b.n{width:30px;height:30px;border-radius:50%;background:var(--bg2);color:var(--green);display:grid;place-items:center;font-size:14px}
+.founder{background:var(--bg2);border-radius:20px;overflow:hidden}
+.founder .ph{background:linear-gradient(180deg,var(--bg2),color-mix(in srgb,var(--bg2) 80%,var(--green)));display:flex;justify-content:center;align-items:flex-end;height:380px;overflow:hidden}
+.founder .ph img{height:100%;width:auto}
+.founder .tx{padding:26px 28px 30px}
+.founder .nm{font-size:24px;font-weight:600;color:var(--ink);letter-spacing:-.02em}
+.founder .rl{font-size:14px;color:var(--green);font-weight:600;margin:2px 0 14px}
+.founder p+p{margin-top:12px}.founder p{font-size:15.5px}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+</style>
+<div class="view" id="v-about" data-title="About us · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / About us</div>
+    <h1>A trading house built for institutional supply.</h1>
+    <p>Green Fields General Trading LTD (GFGT) is a UAE-based trading and supply company founded in 2022. We source directly from qualified manufacturers, manage export logistics end to end and deliver to the point of need, including complex and hard-to-reach locations.</p>
+  </div></section>
+  <section class="band"><div class="wrap about">
+    <div>
+      <h2>From request to handover</h2>
+      <ol class="steps">
+        <li><b class="n">1</b><span><b>Specification.</b> We review the RFQ line by line and raise questions early.</span></li>
+        <li><b class="n">2</b><span><b>Sourcing.</b> Manufacturer selection, authorisation letters, pricing and lead times.</span></li>
+        <li><b class="n">3</b><span><b>Quality.</b> Pre-production samples, material tests and pre-shipment inspection.</span></li>
+        <li><b class="n">4</b><span><b>Logistics.</b> Export documents, freight, customs clearance and inland transport.</span></li>
+        <li><b class="n">5</b><span><b>Handover.</b> Delivery, unloading and, where required, on-site assembly and training.</span></li>
+      </ol>
+      <h2 style="margin-top:44px">Markets we serve</h2>
+      <p style="margin-top:12px">Gulf &amp; Middle East, West Africa, North Africa &amp; the Sahel, the Caribbean, and worldwide by sea and air. Offices in Dubai (HQ) and Abu Dhabi.</p>
+    </div>
+    <aside class="founder" aria-label="Founder">
+      <div class="ph"><img src="img/jihad.webp" alt="Jihad El Baba, Founder and CEO" loading="lazy"></div>
+      <div class="tx">
+        <div class="nm">Jihad El Baba</div>
+        <div class="rl">Founder &amp; Chief Executive Officer</div>
+        <p>Jihad was born and raised in Ghana, into a family whose living was trading, importing, exporting and manufacturing. He learned the business early and from the inside: how goods are sourced, shipped and cleared, and what it takes to deliver on a promise.</p>
+        <p>In 2022 he founded Green Fields General Trading in Dubai and stays personally involved in each contract, from the technical offer to handover at destination. He works in English, Arabic, French and Turkish.</p>
+      </div>
+    </aside>
+  </div></section>
+</div>
+
+<!-- ============ PROJECTS ============ -->
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,4vw,56px);align-items:start}
+.proj>.pg{grid-column:1/-1}
+.proj+.proj{margin-top:clamp(48px,6vw,80px);padding-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+.pgal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:16px}
+.pgal::-webkit-scrollbar{display:none}
+.pgal figure{flex:0 0 auto;margin:0;scroll-snap-align:start;height:clamp(260px,30vw,420px);max-width:88vw;border-radius:14px;overflow:hidden;background:var(--bg2)}
+.pgal img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.pnav{display:flex;align-items:center;gap:10px;margin-top:12px}
+.pnav button{width:46px;height:46px;border-radius:10px;border:0;background:var(--green);color:#fff;font-size:20px;cursor:pointer}
+.pnav button:disabled{opacity:.35;cursor:default}
+.pnav span{font-size:14px;color:var(--muted);margin-left:6px}
+.ptag{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.ptag span{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--bg2);color:var(--ink)}
+.ptag span.y{background:var(--green);color:#fff}
+@media(max-width:900px){.proj{grid-template-columns:1fr}}
+@media(max-width:520px){.pgal figure{height:300px}}
+
+</style>
+<div class="view" id="v-projects" data-title="Projects · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / Projects</div>
+    <h1>Projects delivered</h1>
+    <p>A closer look at contracts we have delivered, from supply and export documentation to transport and handover at destination.</p>
+  </div></section>
+  <section class="band"><div class="wrap" id="projBody"></div></section>
+</div>
+
+<!-- ============ TRACK RECORD ============ -->
+<style>
+.tbl{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:14px;overflow:hidden}
+.tbl th{text-align:left;font-size:13.5px;font-weight:600;color:var(--muted);padding:14px 18px;border-bottom:1.5px solid var(--ink)}
+.tbl td{padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}.tbl tr:last-child td{border-bottom:0}
+.tbl td:first-child{font-weight:600;color:var(--green);white-space:nowrap}.tbl td:nth-child(2){font-weight:600;color:var(--ink)}
+@media(max-width:600px){.tbl{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-6.5em;color:var(--muted);font-weight:500}}
+</style>
+<div class="view" id="v-record" data-title="Track record · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / Track record</div>
+    <h1>Selected contracts, 2023–2026.</h1>
+    <p>Twelve supply contracts across eight countries, with a combined value of USD 1.38 million. References are available to procurement officers on request. <a href="#projects" style="color:var(--lime)">See project photos</a>.</p>
+  </div></section>
+  <section class="band alt"><div class="wrap">
+    <table class="tbl stack" id="tbl"><thead><tr><th>Year</th><th>Client</th><th>Country</th><th>Scope</th></tr></thead><tbody></tbody></table>
+  </div></section>
+</div>
+
+<!-- ============ QUALITY ============ -->
+<style>
+.qual{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.cert{border:1px solid var(--line);border-radius:12px;padding:16px}
+.cert b{display:block;color:var(--ink);font-size:17px}.cert span{font-size:13.5px;color:var(--muted);line-height:1.4;display:block;margin-top:4px}
+.reg{background:var(--bg2);border-radius:16px;padding:26px}
+.reg dl{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;margin:16px 0 0;font-size:15px}
+.reg dt{color:var(--muted)}.reg dd{margin:0;color:var(--ink);font-weight:500}
+@media(max-width:860px){.qual{grid-template-columns:1fr}.certs{grid-template-columns:1fr 1fr}}
+</style>
+<div class="view" id="v-quality" data-title="Quality & compliance · Green Fields">
+  <section class="phead"><div class="wrap">
+    <div class="crumb"><a href="#home">Home</a> / Quality</div>
+    <h1>Standards we hold ourselves and our partners to.</h1>
+    <p>We work only with manufacturers whose quality systems we can document. Certificates and manufacturer authorisation letters are supplied with each technical offer.</p>
+  </div></section>
+  <section class="band"><div class="wrap qual">
+    <div>
+      <h2>Manufacturing partner certifications</h2>
+      <div class="certs">
+        <div class="cert"><b>ISO 9001:2015</b><span>Quality management</span></div>
+        <div class="cert"><b>ISO 14001:2015</b><span>Environmental management</span></div>
+        <div class="cert"><b>ISO 45001:2018</b><span>Occupational health and safety</span></div>
+        <div class="cert"><b>ISO 26000:2021</b><span>Social responsibility, tent partner</span></div>
+        <div class="cert"><b>ISO 10002:2018</b><span>Customer satisfaction, tent partner</span></div>
+      </div>
+      <ul class="feat" style="grid-template-columns:1fr;margin-top:24px">
+        <li>No sales to sanctioned parties or destinations; controlled items supplied only against end-user documentation.</li>
+        <li>Honest lead times, with early notice of any risk to the delivery schedule.</li>
+        <li>Samples available before production, to the specification quoted.</li>
+      </ul>
+    </div>
+    <div class="reg">
+      <h3>Company registration</h3>
+      <dl>
+        <dt>Legal name</dt><dd>Green Fields General Trading LTD</dd>
+        <dt>Trade licence</dt><dd>ADFZ-20590</dd>
+        <dt>UAE VAT (TRN)</dt><dd>100313862300003</dd>
+        <dt>SAM.gov UEI</dt><dd>HCL4MAA63NF1</dd>
+        <dt>UNGM No.</dt><dd>901447</dd>
+        <dt>Offices</dt><dd>Dubai (HQ) · Abu Dhabi</dd>
+      </dl>
+    </div>
+  </div></section>
+</div>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.contact{background:var(--forest);color:rgba(255,255,255,.85);min-height:calc(100vh - 72px)}
+.contact h1{color:#fff;font-size:clamp(32px,4vw,48px);font-weight:600;letter-spacing:-.03em}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
+.cinfo{margin-top:30px;display:grid;gap:18px}
+.cinfo div{border-top:1px solid rgba(255,255,255,.2);padding-top:14px}
+.cinfo span{display:block;font-size:13.5px;color:var(--lime);font-weight:600}
+.cinfo a,.cinfo b{color:#fff;font-size:19px;font-weight:500;text-decoration:none}
+form{background:#fff;color:#141a15;border-radius:18px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:16px;align-self:start}
+form .f{display:grid;gap:6px}form .w{grid-column:span 2}
+label{font-size:14px;font-weight:600}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid #cfd8c8;border-radius:10px;background:#fff;color:#141a15;min-height:48px;width:100%}
+textarea{min-height:140px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:#487629;outline:none;box-shadow:0 0 0 3px rgba(72,118,41,.2)}
+form .btn{justify-self:start}
+#fmsg{grid-column:span 2;font-size:14.5px;display:none;background:#eef5e6;border-radius:10px;padding:14px 16px;color:#1f3a14}
+#fmsg[data-show]{display:block}
+#fmsg button{margin-top:10px;min-height:40px;border-radius:999px;border:1.5px solid #487629;background:none;color:#2f5419;font:600 14px Inter,sans-serif;padding:0 16px;cursor:pointer}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}form .w,#fmsg{grid-column:auto}}
+</style>
+<div class="view" id="v-contact" data-title="Contact · Green Fields">
+  <section class="band contact"><div class="wrap">
+    <div>
+      <div class="kick" style="color:var(--lime)">Contact</div>
+      <h1>Send us your RFQ. We reply with a full technical and financial offer.</h1>
+      <div class="cinfo">
+        <div><span>Email</span><a href="mailto:info@greenfieldsgroup.ae">info@greenfieldsgroup.ae</a></div>
+        <div><span>Telephone</span><a href="tel:+971585132188">+971 585132188</a></div>
+        <div><span>Office</span><b>Office 2306, B2B Tower, Business Bay, Dubai, UAE</b></div>
+      </div>
+    </div>
+    <form id="qform" novalidate>
+      <div class="f"><label for="fn">Full name</label><input id="fn" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="fo">Organisation</label><input id="fo" name="org" autocomplete="organization"></div>
+      <div class="f"><label for="fe">Email</label><input id="fe" name="email" type="email" autocomplete="email" required></div>
+      <div class="f"><label for="fp">Product category</label><select id="fp" name="product"></select></div>
+      <div class="f w"><label for="fq">Requirement</label><textarea id="fq" name="msg" placeholder="Items, quantities, destination and delivery date. Reference your RFQ or ITB number if you have one." required></textarea></div>
+      <button class="btn btn-p" type="submit">Prepare quote request</button>
+      <div id="fmsg" role="status" aria-live="polite"></div>
+    </form>
+  </div></section>
+</div>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<style>
+footer{background:#0e1d0c;color:rgba(255,255,255,.7);font-size:14.5px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;padding-top:48px;padding-bottom:36px}
+footer img{height:56px;width:auto}
+footer h4{color:#fff;font-size:15px;margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{color:rgba(255,255,255,.75);text-decoration:none}footer a:hover{color:#fff}
+footer .bot{border-top:1px solid rgba(255,255,255,.12);padding:18px 0 26px;font-size:13.5px}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr 1fr}footer .wrap>div:first-child{grid-column:span 2}}
+</style>
+<footer>
+  <div class="wrap">
+    <div><img src="img/logo-white.png" alt="Green Fields General Trading LTD" loading="lazy"><p style="margin-top:16px;max-width:38ch">Sourcing, logistics and delivery for humanitarian, development and security operations.</p></div>
+    <div><h4>Products</h4><ul id="flinks"></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#about">About us</a></li><li><a href="#projects">Projects</a></li><li><a href="#record">Track record</a></li><li><a href="#quality">Quality &amp; compliance</a></li><li><a href="#contact">Contact</a></li><li>info@greenfieldsgroup.ae</li><li>+971 585132188</li></ul></div>
+  </div>
+  <div class="wrap bot">© 2026 Green Fields General Trading LTD · Office 2306, B2B Tower, Business Bay, Dubai, UAE · UNGM No. 901447</div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const foodSvg='<svg viewBox="0 0 400 300" style="width:100%;height:100%;background:#2f5419;display:block" aria-hidden="true"><g fill="none" stroke="#b5d38f" stroke-width="5" stroke-linecap="round"><path d="M200 255V95"/>'+[0,1,2,3].map(i=>{const y=110+i*34;return `<path d="M200 ${y}c14-30 40-44 66-42-8 28-34 44-66 42z"/><path d="M200 ${y}c-14-30-40-44-66-42 8 28 34 44 66 42z"/>`}).join('')+'<path d="M200 95c0-26 14-46 30-52-2 28-14 46-30 52zM200 95c0-26-14-46-30-52 2 28 14 46 30 52z"/></g></svg>';
+
+/* product categories */
+const P=[
+ {id:'ambulances',t:'Ambulances & mobile clinics',s:'Toyota and Nissan platforms',img:'amb-hiace.webp',dark:1,d:'Patient transport and 4×4 field ambulances, and Coaster mobile clinics.'},
+ {id:'relief',t:'Humanitarian relief items',s:'Water containers, buckets, latrine boards, tents',img:'jerrycan-semi.webp',ct:1,d:'Water containers, buckets, latrine boards, family and warehouse tents, and water treatment.'},
+ {id:'water',t:'Water treatment',s:'With Concorde-Corodex Group',img:'water-ro.webp',d:'Containerised reverse-osmosis units, filtration and wastewater treatment.'},
+ {id:'vehicles',t:'Toyota vehicles',s:'Land Cruiser, Hilux, Fortuner, Hiace',img:'lc76.webp',ct:1,d:'New vehicles in export specification, delivered to programme locations.'},
+ {id:'armoured',t:'Armoured vehicles',s:'Any Toyota, armoured',img:'lc79-double.webp',ct:1,d:'Every Toyota model can be ordered armoured to the protection level required.'},
+ {id:'ppe',t:'Armour plates & helmets',s:'Personal protective equipment',img:'ppe-set.webp',ct:1,d:'Armour plates, plate carriers, ballistic helmets including UN blue, uniforms and boots.'},
+ {id:'barriers',t:'Barrier systems',s:'Military and flood barriers',img:'barrier-military.webp',d:'HESCO-type sand barriers for force protection, and rapid-deployment flood barriers.'},
+ {id:'food',t:'Bulk food commodities',s:'Wheat, rice, oil, grains',img:'',d:'Staple foods in bulk or bagged, with independent inspection at loading.'}
+];
+const pImg=(p,cls)=>p.img?`<img ${p.ct?'class="ct"':''} src="img/${p.img}" alt="" loading="lazy" ${p.dark?'style="background:rgb(53,59,77)"':''}>`:foodSvg;
+document.getElementById('pgrid').innerHTML=P.map(p=>`<a class="pcard" href="#${p.id}"><div class="im">${pImg(p)}</div><div class="tx"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><span class="go">View products →</span></div></a>`).join('');
+document.getElementById('cats').innerHTML=P.map(p=>`<a href="#${p.id}">${p.img?`<img src="img/${p.img}" alt="" ${p.dark?'style="background:rgb(53,59,77)"':''}>`:''}${esc(p.t)}</a>`).join('');
+document.getElementById('flinks').innerHTML=P.map(p=>`<li><a href="#${p.id}">${esc(p.t)}</a></li>`).join('');
+document.getElementById('foodFig').innerHTML=foodSvg;
+const fp=document.getElementById('fp');
+fp.innerHTML='<option value="">Select a category</option>'+P.map(p=>`<option>${esc(p.t)}</option>`).join('')+'<option>Other</option>';
+
+/* humanitarian relief page */
+const R=[
+ {id:'r-10l',t:'10 L semi-collapsible water container',sub:'Cuboid · one handle · food-grade LDPE',
+  imgs:[['jerrycan-10l.webp','10 L water container with custom embossed logo','w'],['jerrycan-semi.webp','10 L semi-collapsible water container','ct']],
+  p:'A food-grade water container for carrying and storing drinking water at household level. Organisation logos can be embossed on the panel.',
+  f:['Food-grade LDPE','One carrying handle','Screw cap, or screw cap with tap','Cap tethered to the container','Operating range −20 °C to +50 °C','Drop test passed: 2 m, three times'],
+  dims:{h:['Reference','Volume','Weight (g ± 5%)','Expanded size (cm)','Opening (mm)','Joining'],r:[['SD10L-A','10 L','200','23 × 21 × 36','30','Hot melting'],['SD10L-B','10 L','210','23 × 21 × 36','50','Hot melting'],['SD20L','20 L','300','26 × 23 × 40','50','Hot melting']]},
+  pack:{h:['','SD10L-A','SD10L-A tap','SD10L-B','SD10L-B tap','SD20L'],r:[['Pieces per carton','50','30','50','45','30'],['Carton size (cm)','53 × 33 × 41','72 × 22.5 × 35','57.5 × 33 × 40','57.5 × 33 × 40','43 × 39 × 50'],['Carton weight (kg)','11','7','11','11','10'],['Per 20 ft FCL','19,000','15,510','18,000','16,200','9,900'],['Per 40 ft FCL','38,000','31,350','37,250','33,525','20,700'],['Per 40 ft HQ','44,100','34,830','42,000','37,800','24,840']]}},
+ {id:'r-20l',t:'20 L collapsible water container',sub:'Square · two handles · food-grade LDPE',
+  imgs:[['jerrycan-20l.webp','20 L collapsible water container','w ct']],
+  p:'A collapsible container that folds flat for freight and distribution, then holds 20 litres of drinking water at home.',
+  f:['Food-grade LDPE','Two carrying handles','Screw cap, or screw cap with tap','Operating range −20 °C to +50 °C','Drop test passed','Folds flat for shipping'],
+  dims:{h:['Reference','Volume','Weight (g ± 5%)','Expanded size (cm)','Opening (mm)','Joining'],r:[['SD20LS','20 L','310','32 × 28 × 27','50','Hot melting']]},
+  pack:{h:['','SD20LS'],r:[['Pieces per carton','30'],['Carton size (cm)','72 × 28 × 48'],['Carton weight (kg)','11'],['Per 20 ft FCL','8,550'],['Per 40 ft FCL','17,100'],['Per 40 ft HQ','20,160']]}},
+ {id:'r-bucket',t:'20 L bucket with lid and outlet',sub:'Heavy-duty · UV-stabilised · stackable',
+  imgs:[['bucket.webp','20 L plastic bucket with lid and handle','w ct']],
+  p:'A heavy-duty household water bucket with lid, handle and a 50 mm outlet in the cover, made from virgin food-grade polyethylene to EN 1186-3-9.',
+  f:['Virgin food-grade HDPE / LDPE to EN 1186-3-9','UV-stabilised','Stackable and easy to carry','Survives two drops from 2 m when full','Rim returns to shape after compression','Handle holds 28 kg; lid stays sealed if tipped'],
+  dims:{h:['Reference','Material','Volume','Bucket','Lid','Handle','Height','Top Ø','Bottom Ø','Lid outlet'],r:[['SD20LB-PE','PE','20 L','790 g','190 g','40 g','340 mm','315 mm','260 mm','50 mm'],['SD20LB-PP','PP','20 L','740 g','190 g','40 g','340 mm','315 mm','260 mm','50 mm']]},
+  pack:{h:['','Without pallet','With pallet'],r:[['Packing','16 per carton, 91 × 36.5 × 38.5 cm, 17.5 kg, 0.128 m³','6 cartons per pallet, 120 × 100 × 92 cm, 117 kg, 1.1 m³'],['Per 20 ft FCL','3,648','1,800'],['Per 40 ft FCL','7,328','3,600'],['Per 40 ft HQ','8,576','3,600']]}},
+ {id:'r-toilet',t:'Latrine toilet board',sub:'HDPE squatting slab · 120 × 80 cm',
+  imgs:[['toilet-board.webp','HDPE latrine toilet board with foot rests and lid','w ct']],
+  p:'A strong HDPE squatting slab for emergency and camp latrines, supplied with four rebar latches to fix it over the pit.',
+  f:['Made from HDPE','120 × 80 cm, 10 kg','Comes with four rebar latches','Moulded foot rests and hinged cover','Strong and easy to clean','Palletised for freight'],
+  dims:{h:['Reference','Size','Weight'],r:[['SDTB-1','120 × 80 cm','10 kg']]},
+  pack:{h:['','With pallet','Without pallet'],r:[['Pieces per pallet','25','—'],['Pallet size (cm)','120 × 80 × 110','—'],['Per 20 ft container','550','700'],['Per 40 ft / 40 HQ','1,200','1,600']]}},
+ {id:'r-tents',t:'Tents and shelter',sub:'Family shelters and warehouse tents',
+  imgs:[['tent-arched-grey.webp','Arched shelter with grey end walls, assembled in the factory hall'],['tent-family2.webp','Arched family shelter, 4 × 6 m','wide'],['tent-warehouse.webp','Warehouse tent'],['tent-warehouse-int.webp','Storage tent interior']],
+  p:'Arched family shelters and steel-framed warehouse tents with flame-tested cover materials. A manufacturer product manager attends delivery to train teams and oversee first assembly.',
+  specs:[['Family shelter','4.0 × 6.0 m, 2.2 m centre height, galvanised steel arches, PVC-coated cover, door, two windows and vent'],['Warehouse tents','From 30 × 60 ft to 20 × 30 m and larger; side height 3–4 m, centre height to 7 m'],['Frame','Steel, 80 × 160 × 3 mm main profile'],['Roof fabric','650–850 g/m² PVC, blockout, flame-retardant, UV-treated'],['Freight','Five 30 × 60 ft tents per 20 ft container'],['Samples','Delivered within 6–10 days on request']]},
+ {id:'r-water',t:'Water treatment',sub:'With Concorde-Corodex Group',
+  imgs:[['water-ro.webp','Containerised reverse-osmosis water treatment units','wide']],
+  p:'Containerised reverse-osmosis units, filtration and wastewater treatment sized to the water source and the population to be served.',
+  f:['Containerised RO for brackish and seawater','Multimedia, carbon and ultrafiltration','Packaged wastewater treatment plants','Commissioning, training and spare parts'],
+  link:1}
+];
+const tbl=(o,first)=>`<div class="scroll"><table class="d"><thead><tr>${o.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${o.r.map(r=>`<tr>${r.map((c,i)=>i===0?`<th>${esc(c)}</th>`:`<td class="${/^[\d,.]+$/.test(c)?'n':''}">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+document.getElementById('reliefJump').innerHTML=R.map(r=>`<button type="button" data-jump="${r.id}">${esc(r.t.replace('Latrine toilet board','Toilet board'))}</button>`).join('');
+const det=(t,body)=>`<details><summary>${esc(t)}</summary>${body}</details>`;
+const ul=arr=>`<ul>${arr.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+const TAG={'r-10l':'10 L · 20 L','r-20l':'20 L','r-bucket':'20 L','r-toilet':'120 × 80 cm','r-tents':'4 × 6 m to 20 × 30 m','r-water':'Concorde-Corodex'};
+document.getElementById('reliefBody').innerHTML=R.map(r=>{const photo=r.id==='r-water';const many=r.imgs.length>1;
+ const pics=r.imgs.map(([f,a])=>`<img ${photo?'class="cv"':''} src="img/${f}" alt="${esc(a)}" loading="lazy">`).join('');
+ return `<article class="acard rcard" id="${r.id}"><div class="im">${many?`<div class="rs">${pics}</div><div class="rnav"><span>${r.imgs.length} photos</span><button type="button" data-rs="-1" aria-label="Previous photo">←</button><button type="button" data-rs="1" aria-label="Next photo">→</button></div>`:pics}<span class="std">${esc(TAG[r.id]||'')}</span></div><div class="tx"><div class="mk">${esc(r.sub)}</div><h3>${esc(r.t)}</h3><p>${esc(r.p)}</p>
+ ${r.f?det('Features',ul(r.f)):''}
+ ${r.dims?det('Dimensions',tbl(r.dims)+'<p class="note">Measured by hand; small variations are possible.</p>'):''}
+ ${r.pack?det('Packing and shipping',tbl(r.pack)):''}
+ ${r.specs?det('Specification',`<table class="specs" style="margin:0 0 14px">${r.specs.map(([x,y])=>`<tr><th scope="row">${esc(x)}</th><td>${esc(y)}</td></tr>`).join('')}</table>`):''}
+ ${r.link?`<a class="btn btn-p" href="#water">View water treatment</a>`:`<button class="btn btn-p" type="button" data-q="Humanitarian relief items: ${esc(r.t)}">Request a quote</button>`}
+ </div></article>`}).join('');
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rs]');if(!b)return;const g=b.closest('.im').querySelector('.rs');g.scrollBy({left:+b.dataset.rs*g.clientWidth,behavior:'smooth'})});
+
+/* vehicles */
+const V=[
+ {n:'Land Cruiser',m:'LC300',c:'wagon',ty:'Station wagon',img:'',d:'Senior staff and long-distance transport on mixed and rough roads.',del:'Supplied: UNOPS, Damascus, Syria (2026)'},
+ {n:'Land Cruiser',m:'LC76',c:'wagon',ty:'Hardtop · 4.2 L diesel · 4WD',img:'lc76.webp',d:'The standard field vehicle for humanitarian programmes in remote areas.',del:'Supplied: IOM, Benin and Togo (2024)'},
+ {n:'Land Cruiser',m:'LC79 single cab',c:'pickup',ty:'Pick-up · single cab',img:'lc79-single.webp',d:'Cargo, logistics and support for field teams, with a long load bed.'},
+ {n:'Land Cruiser',m:'LC79 double cab',c:'pickup',ty:'Pick-up · double cab',img:'lc79-double.webp',d:'Crew and cargo together for field and security teams.'},
+ {n:'Hilux',m:'',c:'pickup',ty:'Pick-up · double cab',img:'hilux.webp',d:'Versatile light-duty transport for programme and security teams.'},
+ {n:'Fortuner',m:'',c:'suv',ty:'SUV · seven seats',img:'fortuner.webp',d:'Office and liaison transport in urban and peri-urban areas.',del:'Supplied: IOM, Ghana, Togo and Benin (2023)'},
+ {n:'Hiace',m:'',c:'suv',ty:'Van · passenger and panel',img:'hiace.webp',d:'Staff shuttles, site visits, inspections and light cargo.',del:'Supplied: UAE (2025)'}
+];
+const F=[['all','All models'],['wagon','Station wagons'],['pickup','Pick-ups'],['suv','SUVs & vans']];
+const shield='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/></svg>';
+const carSvg='<svg viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 42V30l10-14h56l18 14h14v12"/><path d="M8 42h12m20 0h40m20 0h12"/><circle cx="30" cy="43" r="9"/><circle cx="90" cy="43" r="9"/><path d="M22 28h76"/></svg>';
+const vg=document.getElementById('vgrid'),chips=document.getElementById('chips');let cur='all';
+const drawV=()=>{vg.innerHTML=V.filter(v=>cur==='all'||v.c===cur).map(v=>{const name=(v.n+' '+v.m).trim();return `<article class="vcard"><div class="im">${v.img?`<img src="img/${v.img}" alt="Toyota ${esc(name)}" loading="lazy">`:`<div class="ph">${carSvg}<span>Photo coming soon</span></div>`}<span class="badge">${shield}Armoured option</span></div><div class="tx"><h3>${esc(v.n)}${v.m?` <span>${esc(v.m)}</span>`:''}</h3><div class="ty">${esc(v.ty)}</div><p>${esc(v.d)}</p>${v.del?`<div class="del">${esc(v.del)}</div>`:''}<div class="row"><button class="btn btn-p" type="button" data-q="Toyota vehicles: ${esc(name)}">Request a quote</button></div></div></article>`}).join('')};
+chips.innerHTML=F.map(([k,l])=>`<button class="chip" type="button" data-f="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.f;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));drawV()});
+drawV();
+
+/* ambulances */
+const A=[
+ {mk:'Toyota',n:'Hiace High Roof patient transport ambulance',std:'Type A1 / A2',img:'amb-hiace.webp',d:'A high-roof van ambulance for routine patient transfers, outpatient trips and longer journeys, built to EN 1789 / GSO 1789 Type A requirements.',
+  conv:['Reinforced, insulated patient cabin','Integrated cabin lining and upfitting','Oxygen system','Separate A/C for the patient cabin','Bulkhead with sliding glass window','Medical equipment cabinets','Stainless steel equipment panel','CAN-bus system and intercom','Electronic control panel','12 V / 220 V outlets','Technician seats','PA system and LED light bar','Driver cabin control panel','Medical equipment to EN 1789'],
+  spec:['Toyota Hiace commuter van','6-speed automatic','2.8 L diesel, 4-cyl (161 hp) or 3.5 L petrol, V6 (268 hp)','4×2; 4×4 optional','Dual airbags, ABS','Right-hand drive and suspension lift optional']},
+ {mk:'Toyota',n:'Land Cruiser Hardtop 4×4 ambulance',std:'4×4 field',img:'amb-lc.webp',d:'A rugged off-road ambulance for desert, rural and remote regions where roads are limited and reliability matters most.',
+  conv:['Reinforced, insulated patient cabin','Integrated cabin lining and upfitting','Oxygen system','Separate A/C for the patient cabin','Bulkhead with sliding glass window','Medical equipment cabinets','Stainless steel equipment panel','12 V / 220 V outlets','Technician seats','PA system and LED light bar','Medical equipment to international standards'],
+  spec:['Toyota Land Cruiser hardtop','5-speed manual','4.5 L diesel, V8 (195 hp) or 4.0 L petrol, V6 (228 hp)','4×4','Dual airbags, ABS']},
+ {mk:'Nissan',n:'Urvan patient transport ambulance',std:'Type A1 / A2',img:'amb-urvan.webp',d:'A high-roof, wide-body van ambulance with lower purchase and running costs, suited to fleet patient-transfer programmes on daily routes.',
+  conv:['Reinforced, insulated patient cabin','Integrated cabin lining and upfitting','Oxygen system','Separate A/C for the patient cabin','Bulkhead with sliding glass window','Medical equipment cabinets','Stainless steel equipment panel','CAN-bus system and intercom','12 V / 220 V outlets','Technician seats','PA system and LED light bar','Medical equipment to EN 1789'],
+  spec:['Nissan Urvan high roof, wide body','5-speed manual','2.5 L petrol, 4-cyl, 108 kW, 213 Nm','4×2','Dual airbags, ABS','Left-hand drive']},
+ {mk:'Toyota',n:'Coaster mobile clinic',std:'Custom build',img:'amb-coaster.webp',cv:1,d:'A compact mobile clinic for consultations, screening and community outreach, practical in town and on unsurfaced rural roads.',
+  conv:['Consultation and examination areas','Medical equipment to the programme','Power supply and generator options','Climate control','Side awning for outdoor triage','Layout designed per application'],
+  spec:['Toyota Coaster chassis','Interior configured to the programme','Built to applicable international standards']}
+];
+document.getElementById('agrid').innerHTML=A.map(a=>`<article class="acard"><div class="im"><img ${a.cv?'class="cv"':''} src="img/${a.img}" alt="${esc(a.mk+' '+a.n)}" loading="lazy"><span class="std">${esc(a.std)}</span></div><div class="tx"><div class="mk">${esc(a.mk)}</div><h3>${esc(a.n)}</h3><p>${esc(a.d)}</p><details><summary>${a.cv?'Clinic conversion':'Ambulance conversion'}</summary><ul>${a.conv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details><details><summary>Vehicle specification</summary><ul>${a.spec.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details><button class="btn btn-p" type="button" data-q="Ambulances & mobile clinics: ${esc(a.mk+' '+a.n)}">Request a quote</button></div></article>`).join('');
+const gal=document.getElementById('gal'),gP=document.getElementById('gPrev'),gN=document.getElementById('gNext');
+const gIdx=()=>Math.round(gal.scrollLeft/Math.max(1,gal.clientWidth));
+const gGo=i=>{const f=gal.children[Math.max(0,Math.min(gal.children.length-1,i))];gal.scrollTo({left:f.offsetLeft-gal.offsetLeft,behavior:'smooth'})};
+const gUpd=()=>{const i=gIdx();gP.disabled=i<=0;gN.disabled=i>=gal.children.length-1};
+gP.addEventListener('click',()=>gGo(gIdx()-1));gN.addEventListener('click',()=>gGo(gIdx()+1));
+gal.addEventListener('scroll',()=>requestAnimationFrame(gUpd));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();gGo(gIdx()+1)}if(e.key==='ArrowLeft'){e.preventDefault();gGo(gIdx()-1)}});
+gUpd();
+
+/* projects */
+const PJ=[
+ {id:'pj-unops-lc300',y:'2026',client:'UNOPS',country:'Syria',cat:'vehicles',t:'Two Toyota Land Cruiser LC300 delivered to Damascus',
+  d:'Two new Toyota Land Cruiser LC300 station wagons supplied to UNOPS under a purchase order. Each vehicle was fully transit-wrapped in Dubai, then moved by car carrier overland to Damascus and handed over to the UNOPS team.',
+  facts:[['Client','UNOPS'],['Destination','Damascus, Syria'],['Vehicles','2 × Toyota Land Cruiser LC300'],['Scope','Supply, transit protection, export documents, overland transport and handover']],
+  imgs:[['p1-unops-3.webp','Transit-wrapped Land Cruiser LC300 loaded on a recovery truck in Dubai'],['p1-unops-4.webp','Wrapped Land Cruiser LC300 on a flatbed, ready to leave the yard'],['p1-unops-1.webp','Land Cruiser LC300 secured on the car carrier for the road to Damascus'],['p1-unops-2.webp','Car carrier loaded for the overland journey']]},
+ {id:'pj-iom-haiti',y:'2025',client:'IOM',country:'Haiti',cat:'ppe',t:'Ballistic protection and uniforms for a security force in Haiti',
+  d:'Supplied to IOM under two purchase orders in December 2025: hard armour plates, plate carriers, ballistic helmets, field uniforms and military boots. Plates were checked against their protection rating, every item was packed and labelled for the mission, and the shipment was loaded into containers for delivery to Haiti.',
+  facts:[['Client','IOM (International Organization for Migration)'],['Destination','Haiti'],['Ballistic helmets','450'],['Armour plates','700, NIJ Level IV (Al₂O₃ ceramic + PE), 250 × 300 mm'],['Plate carriers','350 armoured vests with MOLLE pouches'],['Also supplied','Field uniforms and military boots'],['Scope','Production follow-up, inspection, labelling, packing and container loading']],
+  imgs:[['p2-plate-tested.webp','Armour plate after ballistic testing, rounds stopped by the plate'],['p2-plate-nij4.webp','Armour plate label: Al2O3 + PE, NIJ Level IV, 250 × 300 mm'],['p2-carrier.webp','Tan plate carrier with magazine and utility pouches'],['p2-carrier-2.webp','Plate carrier side view with quick-release buckle and padded shoulders'],['p2-helmet-tan.webp','Tan ballistic helmet with side rails'],['p2-helmet-green.webp','Olive ballistic helmet with side rails and loop panels'],['p2-helmet-black.webp','Black ballistic helmet with NVG shroud'],['p2-plates.webp','Armour plates in stock before dispatch'],['p2-strikeface.webp','Armour plate, strike face'],['p2-uniforms.webp','Field uniforms in production'],['p2-uniforms-2.webp','Combat shirts in quality check'],['p2-container.webp','Labelled cartons loaded in the shipping container']]},
+ {id:'pj-iom-mauritania',y:'2025',client:'IOM',country:'Mauritania',cat:'barriers',t:'7,220 m of flood line defence barrier for Mauritania',
+  d:'Supply and installation of a 7,220 m flood line defence barrier for IOM in Mauritania. The cellular mesh-and-geotextile units were produced under our follow-up, checked before loading, palletised and labelled for IOM, then shipped in 72 numbered pallets loaded into 4 containers.',
+  facts:[['Client','IOM (International Organization for Migration)'],['Destination','Mauritania'],['Barrier length','7,220 m flood line defence barrier'],['Construction','Galvanised welded mesh with geotextile lining, delivered flat-packed'],['Shipment','72 labelled pallets in 4 containers, loaded October 2025'],['Scope','Supply, inspection, palletising, container loading and installation']],
+  imgs:[['p3-factory-visit.webp','Factory visit and production inspection'],['p3-tower.webp','Filled barrier units stacked for load testing'],['p3-tower-wide.webp','Test wall of filled barrier units at the factory'],['p3-green-barriers.webp','Olive barrier units filled with gravel'],['p3-barrier-gf.webp','Assembled flood barrier line with Green Fields marking'],['p3-pallet-label.webp','Pallet 1 of 72, labelled for IOM and Green Fields'],['p3-warehouse-1.webp','Flat-packed barrier units palletised in the factory'],['p3-warehouse-2.webp','Pallets wrapped and strapped before loading'],['p3-container-72.webp','Pallets 71 and 72 loaded in the container'],['p3-container-rear.webp','Pallets loaded and ready for sealing'],['p3-container-inside.webp','Pallets 14 and 15 inside the container'],['p3-container-17.webp','Pallets 17 and 18 in the container'],['p3-truck.webp','Loaded container leaving the factory'],['p3-wire.webp','Galvanised wire coils used to make the mesh panels']]},
+ {id:'pj-iom-lc76',y:'2024',client:'IOM',country:'Benin · Togo',cat:'vehicles',t:'Five Toyota Land Cruiser LC76 for IOM in Benin and Togo',
+  d:'Five new Toyota Land Cruiser LC76 hardtops with the 4.2 L diesel engine, supplied to IOM for its programmes in Benin and Togo. The vehicles were prepared in Dubai, lashed inside containers for sea freight, and delivered DAP Lomé for the Togo order.',
+  facts:[['Client','IOM (International Organization for Migration)'],['Destinations','Benin and Togo'],['Vehicles','5 × Toyota Land Cruiser LC76, 4.2 L diesel, 4WD'],['Terms','DAP Lomé (Togo)'],['Scope','Supply, export documents, container lashing, sea freight and delivery']],
+  imgs:[['p4-lineup.webp','Land Cruiser LC76 vehicles lined up in Dubai before shipment'],['p4-flatbed.webp','Land Cruiser LC76 on a flatbed to the loading yard'],['p4-container.webp','Land Cruiser LC76 being lashed inside a container'],['p4-lashing.webp','Cross-lashing secures the vehicle for sea freight'],['p4-delivered.webp','Land Cruiser LC76 vehicles delivered in West Africa']]},
+ {id:'pj-iom-fortuner',y:'2023',client:'IOM',country:'Ghana · Togo · Benin',cat:'vehicles',t:'Three Toyota Fortuner for IOM offices in West Africa',
+  d:'Three new Toyota Fortuner SUVs supplied to IOM for its offices in Ghana, Togo and Benin. The vehicles were chocked and cross-lashed inside containers in Dubai, shipped by sea, then unloaded and delivered to each office.',
+  facts:[['Client','IOM (International Organization for Migration)'],['Destinations','Ghana, Togo and Benin'],['Vehicles','3 × Toyota Fortuner'],['Routing','One by container to Benin; two to Ghana, one of them onward to Lomé, Togo'],['Scope','Supply, export documents, container lashing, sea freight, transit and delivery']],
+  imgs:[['p5-lashing-pair.webp','Two Fortuner SUVs lashed nose to tail inside a container'],['p5-container.webp','Fortuner chocked and cross-lashed for sea freight'],['p5-lashing.webp','Wheel chocks and ratchet straps securing the vehicle'],['p5-unloading.webp','Fortuner unloaded from the container at destination'],['p5-delivered.webp','Fortuner delivered to the IOM office'],['p5-ghana.webp','Fortuner delivered in Ghana']]}
+];
+document.getElementById('projBody').innerHTML=PJ.map(p=>{const cat=P.find(c=>c.id===p.cat);return `<article class="proj" id="${p.id}">
+ <div class="pg"><div class="pgal" tabindex="0" aria-label="Photos: ${esc(p.t)}">${p.imgs.map(([f,a])=>`<figure><img src="img/${f}" alt="${esc(a)}" loading="lazy"></figure>`).join('')}</div>
+ <div class="pnav"><button type="button" data-pg="-1" aria-label="Previous photos">←</button><button type="button" data-pg="1" aria-label="Next photos">→</button><span>${p.imgs.length} photos</span></div></div>
+ <div><div class="ptag"><span class="y">${esc(p.y)}</span><span>${esc(p.client)}</span><span>${esc(p.country)}</span></div>
+ <h2>${esc(p.t)}</h2><p style="margin-top:14px">${esc(p.d)}</p></div>
+ <div><table class="specs" style="margin-top:0">${p.facts.map(([a,b])=>`<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`).join('')}</table>
+ ${cat?`<a class="btn btn-p" href="#${cat.id}" style="margin-top:24px">View ${esc(cat.t)}</a>`:''}</div></article>`}).join('');
+const pgUpd=g=>{const nav=g.parentElement.querySelector('.pnav');const [b0,b1]=nav.querySelectorAll('button');b0.disabled=g.scrollLeft<=4;b1.disabled=g.scrollLeft+g.clientWidth>=g.scrollWidth-4};
+document.querySelectorAll('.pgal').forEach(g=>{g.addEventListener('scroll',()=>requestAnimationFrame(()=>pgUpd(g)));g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();g.scrollBy({left:(e.key==='ArrowRight'?1:-1)*g.clientWidth,behavior:'smooth'})}});pgUpd(g)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pg]');if(!b)return;const g=b.closest('.proj').querySelector('.pgal');g.scrollBy({left:+b.dataset.pg*g.clientWidth,behavior:'smooth'})});
+
+/* track record */
+const T=[['2026','UNOPS','Syria','Two Toyota Land Cruiser LC300 delivered to Damascus'],['2025','IOM','Haiti','Armour plates, plate carriers, vests, ballistic helmets, uniforms and military boots'],['2025','IOM','Mauritania','Supply and installation of flood line defence barriers, 7,220 m'],['2025','Fattal Industries S.A.S','France','Engineering drawings and deployment study for a flood line barrier system'],['2025','Dig In Architecture Consultants','UAE','One Toyota Hiace and three Toyota Fortuner'],['2024','IOM','Benin','Toyota Land Cruiser LC76 4.2 L diesel'],['2024','IOM','Togo','Toyota Land Cruiser LC76 4.2 L diesel 4WD, delivered DAP Lomé'],['2024','Confidential client','—','13 km sand defence barrier: supply, delivery and consultancy'],['2024','Confidential client','—','6 km sand defence barrier: supply, delivery and consultancy'],['2024','Dig In Architecture Consultants','UAE','5 km temporary separation wall'],['2023','IOM','Ghana · Togo · Benin','Three Toyota Fortuner for IOM offices']];
+document.querySelector('#tbl tbody').innerHTML=T.map(r=>'<tr>'+r.map(c=>`<td>${esc(c)}</td>`).join('')+'</tr>').join('');
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i++;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+
+/* router */
+const views=[...document.querySelectorAll('.view')];
+
+let pendingJump=null;
+const show=()=>{
+ let h=(location.hash||'#home').slice(1);
+ let target=null;
+ if(h==='products'){h='home';target='products'}
+ let v=document.getElementById('v-'+h);
+ if(!v){const el=document.getElementById(h);const pv=el&&el.closest('.view');if(pv){v=pv;target=h}else v=document.getElementById('v-home')}
+ views.forEach(x=>x===v?x.setAttribute('data-on',''):x.removeAttribute('data-on'));
+ document.title=v.dataset.title||document.title;
+ if(v.id==='v-projects')requestAnimationFrame(()=>document.querySelectorAll('.pgal').forEach(pgUpd));
+ const vid=v.id.slice(2);
+ const isCat=P.some(p=>p.id===vid);
+ document.querySelectorAll('.nav a,.cats a').forEach(a=>{const h=a.getAttribute('href').slice(1);(h===vid||(isCat&&h==='products'))?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ const ca=document.querySelector('.cats a[aria-current]');if(ca)ca.scrollIntoView({block:'nearest',inline:'nearest'});
+ const t=pendingJump||target;pendingJump=null;
+ if(t){requestAnimationFrame(()=>document.getElementById(t)?.scrollIntoView())}else window.scrollTo(0,0);
+};
+window.addEventListener('hashchange',show);
+
+/* in-page jumps */
+document.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){document.getElementById(j.dataset.jump)?.scrollIntoView({behavior:'smooth'})}});
+
+/* quote prefill */
+const ta=document.getElementById('fq');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;e.preventDefault();const q=b.dataset.q;const line=P.find(p=>q.startsWith(p.t));fp.value=line?line.t:'Other';const item=q.includes(': ')?q.split(': ').slice(1).join(': '):q;if(!ta.value.includes(item))ta.value=(ta.value?ta.value+'\n':'')+item+': ';if(location.hash==='#contact')show();else location.hash='contact';setTimeout(()=>ta.focus({preventScroll:true}),60)});
+
+/* form */
+const form=document.getElementById('qform'),msg=document.getElementById('fmsg');
+form.addEventListener('submit',e=>{e.preventDefault();
+ const v=n=>form.elements[n].value.trim();
+ if(!v('name')||!v('email')||!v('msg')){msg.dataset.show='';msg.textContent='Please add your name, email and requirement.';return}
+ const subject='Quote request'+(v('product')?' – '+v('product'):'');
+ const body=`Name: ${v('name')}\nOrganisation: ${v('org')}\nEmail: ${v('email')}\nProduct category: ${v('product')}\n\n${v('msg')}`;
+ const href='mailto:info@greenfieldsgroup.ae?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+ msg.dataset.show='';
+ msg.innerHTML='Your request is ready. <a href="'+href+'">Open it in your email app</a>, or copy it and send it to <b>info@greenfieldsgroup.ae</b>.<br><button type="button" id="cp">Copy request</button>';
+ document.getElementById('cp').addEventListener('click',async ev=>{try{await navigator.clipboard.writeText(subject+'\n\n'+body);ev.target.textContent='Copied'}catch(_){ev.target.textContent='Copy not available here'}});
+});
+
+show();
+}
+</script>
+</body>
+</html>
